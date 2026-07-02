@@ -1,0 +1,58 @@
+Reunión de seguimiento del proyecto Sistema de Inventarios
+
+Participantes:
+- Carlos
+- Ana
+- Luis
+- Sofía
+
+Carlos:
+Buenos días a todos. El objetivo de esta reunión es revisar el avance del sistema de inventarios y definir las actividades para terminar el primer módulo antes de finalizar el mes.
+
+Ana:
+En cuanto al desarrollo, el módulo de productos ya quedó terminado. También finalizamos el catálogo de categorías. Sin embargo, todavía falta integrar el módulo de proveedores con la base de datos.
+
+Luis:
+Del lado de infraestructura ya tenemos preparado el servidor de pruebas, pero todavía falta configurar las copias de seguridad automáticas.
+
+Sofía:
+Yo terminé las pantallas principales del sistema. Esta semana comenzaré con las pruebas de usabilidad.
+
+Carlos:
+Perfecto. Entonces el primer acuerdo será liberar una versión preliminar para pruebas internas el próximo viernes.
+
+Todos:
+De acuerdo.
+
+Carlos:
+Ana, necesito que termines la integración del módulo de proveedores antes del jueves.
+
+Ana:
+Sí, sin problema. Lo tendré listo el jueves por la tarde.
+
+Carlos:
+Luis, configura las copias de seguridad automáticas.
+
+Luis:
+Entendido. Lo haré entre martes y miércoles.
+
+Carlos:
+Sofía, prepara una lista de observaciones de usabilidad.
+
+Sofía:
+Perfecto, la enviaré el lunes.
+
+Carlos:
+También necesitamos actualizar la documentación técnica antes de la entrega.
+
+Carlos:
+Si hay riesgos?
+
+Luis:
+El proveedor del servidor podría retrasar el almacenamiento.
+
+Carlos:
+Perfecto, lo registramos.
+
+Carlos:
+Gracias a todos.
